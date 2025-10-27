@@ -22,7 +22,7 @@
 }
 
 .logo{
-    width: 70px;
+    width: 30px;
 }   
 
 .navbar{
@@ -43,4 +43,84 @@
     flex: 1;
     list-style: none;
     margin-left: 12%;
+}
+
+.nev-items li a{
+    text-decoration: none;
+    color: white;
+    font-size: 23px;
+}
+
+.nev-items li::before{
+    content: '';
+    width: 0%;
+    background: #15cece;
+    display: block;
+    margin: auto;
+    transition: 0.5s;
+    height: 2px;
+}
+.nev-items li:hover::before{
+    width: 60%;
+}
+.btn{
+    padding: 10px 30px;
+    background-color: #15cece;
+    color: white;
+    border: none;
+    font-size: 23px;
+    cursor: pointer;
+    letter-spacing: 2px;
+}
+.btn:hover{
+    background-color: #0bbaba;
+}
+.burger{
+    display: none;
+    position: absolute;
+    top: 6px;
+    right: 5%;
+    cursor: pointer;
+    color: white;
+    font-size: 30px;
+}
+/*    main    */
+.main{
+    width: 90%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+}
+.main h1{
+    font-weight: bold;
+    font-size: 3em;
+    padding-bottom: 5px;
+}
+.para{
+    padding-top: 20px;
+    width: 90%;
+    right: 21%;
+    position: absolute;
+    font-weight: 600;
+    font-size: 16px; 
+}
+
+.search input{
+    padding: 20px 30px;
+    width: 50%;
+    border: none;
+    outline: none;
+}
+.btn1{
+    position: relative;
+    padding: 15px 30px;
+    right: 4px;
+    top: 3px;
+    border: none;
+    font-size: 21px;
+    font-weight: 800;
+    background-color: #f60086;
 }
