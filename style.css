@@ -5,7 +5,7 @@
     margin: 0%;
     padding: 0%;
     text-transform: capitalize;
-    transition: all is ease-out;
+    transition: all is 0.3s ease-in-out;
     font-family: 'Lato', sans-serif;
     font-family: 'Noto Sans', sans-serif;
 }
@@ -13,7 +13,7 @@
 .background{
     height: 100vh;
     width: 100%;
-    background-image: linear-gradient(rgba(2 10 10/57%), rgba(2 10 10/20%)),
+    background-image: linear-gradient(rgba(2 10 10, 0.57), rgba(2 10 10, 0.20)),
     url("img/travel.jpg");
     background-repeat: no-repeat;
     background-size: cover;
@@ -22,7 +22,7 @@
 }
 
 .logo{
-    width: 30px;
+    width: 60px;
 }   
 
 .navbar{
@@ -33,25 +33,25 @@
     align-items: center;
 }
 
-.nev-items{
+.nav-items{
     display: flex;
     width: 40%;
     justify-content: space-between;
     align-items: center;
 }
-.nev-items li{
+.nav-items li{
     flex: 1;
     list-style: none;
     margin-left: 12%;
 }
 
-.nev-items li a{
+.nav-items li a{
     text-decoration: none;
     color: white;
     font-size: 23px;
 }
 
-.nev-items li::before{
+.nav-items li::before{
     content: '';
     width: 0%;
     background: #15cece;
@@ -60,7 +60,7 @@
     transition: 0.5s;
     height: 2px;
 }
-.nev-items li:hover::before{
+.nav-items li:hover::before{
     width: 60%;
 }
 .btn{
@@ -123,4 +123,23 @@
     font-size: 21px;
     font-weight: 800;
     background-color: #f60086;
+}
+/*    services    */
+.ser{
+    width: 80%;
+    margin: auto;
+    padding: 4% 0;
+    text-align: center;
+}
+.row{
+    display: flex;
+    justify-content: center;
+   text-align: center;
+}
+.box{
+    color: white;
+    padding: 2%;
+}
+.box p{
+    padding-top: 3%;
 }
